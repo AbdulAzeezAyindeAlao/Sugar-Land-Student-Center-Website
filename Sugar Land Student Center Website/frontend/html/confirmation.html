@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UH-Sugar Land Student Center Services</title>
+
+
+
+
+
+
+
+
+
+    <link rel="stylesheet" href="../css/confirmation_page_styles.css">
+    <script src="../javascript/menu_navigation_script.js" defer></script>
+</head>
+<body> 
+    <header class="header">
+        <a href="homepage.html"><img src="../../images/school_logo.png" alt="UH Logo" class="logo-image"></a>
+        <h1><a href="homepage.html">UH-Sugar Land Student Center Services</a></h1>
+    </header>
+
+    <nav class="nav-menu">
+        <button class="menu-toggle">&#9776;</button>
+        <ul class="menu-list">
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="room-booking.html">Room Booking</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h2><u>Booking Confirmation</u></h2>
+        <div class="confirmation-container">
+            <h1>Booking Successful!</h1>
+            <p>You have successfully booked Room <span id="roomNumber"></span> for the date: <span id="bookingDate"></span>.</p>
+            <p>Remember the collect and return the key to door.</p>
+            <p>If you have any questions or need to make changes to your booking, please contact us.</p>
+            <p>Thank you for booking with us!</p>
+            <button class="button" onclick="window.location.href = 'room-booking.html';">Go back to Booking</button>
+        </div>
+    </main>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const roomNumber = urlParams.get('room');
+        const bookingDate = urlParams.get('date');
+
+        console.log('Room Number:', roomNumber);
+        console.log('Booking Date:', bookingDate);
+
+        document.getElementById('roomNumber').textContent = roomNumber;
+        document.getElementById('bookingDate').textContent = bookingDate;
+    </script>
+
+    <footer class="footer">
+        <a href="homepage.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="room-booking.html">Room Booking</a>
+        <a href="services.html">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+        <p>&copy; 2025 UH-Sugar Land Student Center. All rights reserved.</p>
+    </footer>
+</body>
+</html>

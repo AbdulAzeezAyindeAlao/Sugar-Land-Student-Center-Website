@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - UH Sugar Land Student Center</title>
+
+
+
+
+
+
+
+
+    
+    <link rel="stylesheet" href="../css/non_confirmation_page_styles.css">
+    <script src="../javascript/menu_navigation_script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <a href="homepage.html"><img src="../../images/school_logo.png" alt="UH Logo" class="logo-image"></a>
+        <h1><a href="homepage.html">UH-Sugar Land Student Center Services</a></h1>
+    </header>
+    <nav class="nav-menu">
+        <button class="menu-toggle">&#9776;</button>
+        <ul class="menu-list">
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="room-booking.html">Room Booking</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+    <main class="main-content">
+        <h2><u>Booking Declined</u></h2>
+        <div class="confirmation-container">
+          <p id="declineMessage"></p>
+          <p>Please try booking another room or time.</p>
+          <button class="button" onclick="window.location.href = 'room-booking.html';">Pick Another Room or Time</button>
+        </div>
+      </main>
+    
+      <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const message = urlParams.get('message');
+        document.getElementById('declineMessage').textContent = message || "This room is not available on that day.";
+      </script>
+    
+      <footer class="footer">
+        <a href="homepage.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="room-booking.html">Room Booking</a>
+        <a href="services.html">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+        <p>&copy; 2025 UH-Sugar Land Student Center. All rights reserved.</p>
+      </footer>
+</body>
+</html> 

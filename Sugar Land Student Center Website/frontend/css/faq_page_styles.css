@@ -1,0 +1,252 @@
+/* styles.css */
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+.header {
+    background-color: #ff0000;
+    color: #fff;
+    padding: 5px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%; /* Ensures the header spans the full width */
+    z-index: 1000; /* Keeps the header on top of other content */
+}
+
+.logo-image {
+    width: 80px; /* Adjust the size of the logo as needed */
+    height: 80px;
+    margin-left: 0px; /* Space between logo and text */
+    padding-top: 1px;
+    padding: 1px; 
+    right: 1000px;
+}
+
+body {
+    margin-top: 80px; /* Add space at the top to prevent content from being hidden behind the header */
+}
+
+h2 {
+    margin-bottom: 5px;
+    color: #ff0000;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.header a {
+    background-color: #ff0000;
+    color: #fff;
+    text-decoration: none;
+}
+
+.header a:hover {
+    text-decoration: underline;
+}
+
+
+.main-image {
+    height: 100px;
+    width: 100px;
+}
+
+/* FAQ Page Styles */
+/* FAQ Section */
+.faq-section {
+    margin: 20px 0;
+}
+
+.faq-item {
+    background-color: #1d94cb;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 80%; /* Make the FAQ item width shorter */
+    margin-left: auto; /* Center the FAQ items */
+    margin-right: auto;
+}
+
+.faq-question {
+    font-size: 18px;
+    cursor: pointer;
+    margin: 0;
+    color: #f3f2f2;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.faq-question:hover {
+    text-decoration: underline; /* Underline text when hovered */
+}
+
+.faq-answer {
+    display: none;
+    margin-top: 10px;
+    font-size: 16px;
+    color: #f3f2f2;
+}
+
+/* Dropdown Arrow */
+.faq-question::after {
+    content: '▼';
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+/* Open FAQ with Answer */
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+.faq-item.active .faq-question::after {
+    transform: rotate(180deg);
+}
+
+
+
+/* Sidebar Navigation Menu */
+.nav-menu {
+    position: fixed;
+    left: 0;
+    height: calc(100vh - 100px);
+    width: 60px;  
+    background-color: #008000;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    border: 2px solid #000; 
+    gap: 15px;
+    transition: width 0.3s ease;
+    overflow: hidden;
+}
+
+/* Expanded Sidebar */
+.nav-menu.expanded {
+    width: 250px; /* Expanded width */
+}
+
+/* Hamburger Button */
+.menu-toggle {
+    background-color: transparent;
+    border: none;
+    font-size: 40px;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Menu List */
+.menu-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    opacity: 0; /* Hidden by default */
+    transition: opacity 0.3s ease;
+}
+
+/* Show Menu Links When Sidebar Expands */
+.nav-menu.expanded .menu-list {
+    opacity: 1; /* Display links when sidebar expands */
+}
+
+/* Menu Links */
+.menu-list li a {
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+/* Hover Effect for Menu Links */
+.menu-list li a:hover {
+    background-color: #006400;
+}
+/* Adjust Main Content When Sidebar Expands */
+.nav-menu.expanded ~ .main-content {
+    margin-left: 250px; /* Adjusted margin to match expanded sidebar width */
+}
+
+/* Main Content */
+.main-content {
+    padding: 50px;
+    background-color: #f5f1ce;
+    text-align: center;
+    margin-left: 75px;
+    margin-top: 1px;
+    border-radius: 10px;
+    transform: scale(0.9);
+    transition: transform 0.3s ease-in-out;
+    align-items: center;
+    justify-content: center;     
+}
+
+body {
+    background: #f5f1ce;
+}
+
+/* Footer */
+.footer {
+    background-color: #f4a460;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 80px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #000; 
+}
+
+.footer a {
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: large;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
